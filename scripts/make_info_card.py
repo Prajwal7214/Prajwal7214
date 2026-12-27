@@ -47,7 +47,8 @@ HOST = "Prajwal7214"   # shown as  you@github  in the header
 
 ROWS = [
     ("host",),
-    ("kv", "Now", "Full Stack Developer Intern @ Ateion"),
+    ("kv", "Now", "Full Stack Developer Intern @ Raveblue"),
+    ("kv", "Before", "Full Stack Developer Intern @ Ateion"),
     ("kv", "Also", "AI/ML Intern @ Infosys Springboard"),
     ("kv", "Edu", "Computer Engineering Student"),
     ("gap",),
